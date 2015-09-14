@@ -1,2 +1,2 @@
 # 9/14
-* [Much More Than Trees: Forests are Key to Sustainable Development](http://foodtank.com/news/2015/09/much-more-than-trees-forests-are-key-to-sustainable-development) - Food Tank (Chris)
+* [Much More Than Trees: Forests are Key to Sustainable Development](http://foodtank.com/news/2015/09/much-more-than-trees-forests-are-key-to-sustainable-development) - Food Tank (Chris) - The rate of deforestation has decreased by over 50 percent since 1990, despite all time high need for wood. Used for parts of daily life from use in shelter to production of energy, forests are unparalleled in their importance to sustainable development.
