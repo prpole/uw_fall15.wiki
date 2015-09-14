@@ -1,0 +1,2 @@
+# 9/14
+* [Middle East faces water shortages for the next 25 years, study says](http://www.theguardian.com/environment/2015/aug/27/middle-east-faces-water-shortages-for-the-next-25-years-study-says) (Saiti)
