@@ -1,0 +1,2 @@
+# 9/14
+* [Climate-smart cities could save the world $22tn, say economists](http://www.theguardian.com/environment/2015/sep/08/climate-smart-cities-could-save-the-world-22tn-say-economists) - The Guardian (Mohamed) - I find it interesting how ideas have to have economic benefit for them to be widely considered. For an idea to gain popularity, does it have to be tied to economics? Can saving Earth not be good enough?
