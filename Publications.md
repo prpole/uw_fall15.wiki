@@ -1,11 +1,12 @@
 # Major Newspapers
 * [NY Times -
     Environment](http://www.nytimes.com/pages/science/earth/index.html) (Phil)
-* [The Guardian](http://www.theguardian.com/) (Saiti)
+* [The Guardian](http://www.theguardian.com/) (Saiti, Tulsi, Mohamed)
 
 # Magazines
 * [Environment Magazine](http://www.environmentmagazine.org) (Sammy)
 * [The Economist](http://www.economist.com/) (Sakila)
+* [Chicago Magazine](http://www.chicagomag.com) (Vasudha)
 
 # News and Opinion Sites
 * [Clean Technica](http://cleantechnica.com/) (Marco)
