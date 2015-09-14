@@ -7,11 +7,15 @@
 * [Environment Magazine](http://www.environmentmagazine.org) (Sammy)
 * [The Economist](http://www.economist.com/) (Sakila)
 
-# News Sites
+# News and Opinion Sites
 * [Clean Technica](http://cleantechnica.com/) (Marco)
+* [Burlington Free Press](http://www.burlingtonfreepress.com/) (Alex H.)
+* [Green Biz](http://www.greenbiz.com/) (Paulina)
+* [The Conversation](https://theconversation.com/us) (Alex K.)
 
 # Blogs
 * [State of the Planet - Earth Institute](http://blogs.ei.columbia.edu/) (Phil)
+* [The Sinosphere (NY Times Blog)](http://sinosphere.blogs.nytimes.com/) (Gary)
 
 # Organizations
 * [Food Tank](http://foodtank.com/) (Chris)
