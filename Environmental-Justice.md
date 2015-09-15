@@ -1,2 +1,2 @@
 # 9/14
-* [Pope Francis warns of 'grave consequences' if climate change is ignored](http://www.catholicnewsagency.com/news/pope-francis-warns-of-grave-consequences-if-climate-change-is-ignored-94848/) 
+* [Pope Francis warns of 'grave consequences' if climate change is ignored](http://www.catholicnewsagency.com/news/pope-francis-warns-of-grave-consequences-if-climate-change-is-ignored-94848/) - Catholic News Agency (Vasudha) - In a meeting hosted by the Foundation for Sustainable Development, Pope Francis reinforced some of Leopold's assertions from "The Land Ethic," namely the vicious cycle of poverty and unsustainable living and the collective ethical obligation communities have to the environment.
