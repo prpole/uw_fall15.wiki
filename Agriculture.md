@@ -1,0 +1,3 @@
+# 9/21
+
+* [Urban Farming Hits The Roof](http://www.huffingtonpost.com/x-prize-foundation/urban-farming-hits-the-ro_b_8149592.html) - Huffington Post (Marco) - Urban farming has begun to gain popularity in many cities across the country. It is an efficient and sustainable use of previously neglected rooftop space, and can provide fresh food for people living in cities who would otherwise not have easy access to fresh, nutritious goods. A startup firm called Gotham Greens utilizes the rooftop space above a Whole Foods in Brooklyn, and distributes all of its produce to locations within a seven mile radius, including the Whole Foods underneath the farm.
