@@ -1,3 +1,6 @@
 # 9/21
 
 * [Urban Farming Hits The Roof](http://www.huffingtonpost.com/x-prize-foundation/urban-farming-hits-the-ro_b_8149592.html) - Huffington Post (Marco) - Urban farming has begun to gain popularity in many cities across the country. It is an efficient and sustainable use of previously neglected rooftop space, and can provide fresh food for people living in cities who would otherwise not have easy access to fresh, nutritious goods. A startup firm called Gotham Greens utilizes the rooftop space above a Whole Foods in Brooklyn, and distributes all of its produce to locations within a seven mile radius, including the Whole Foods underneath the farm.
+
+#9/21
+* [Farming is a Leading Cause of Air Pollution](http://grist.org/news/a-huge-amount-of-air-pollution-comes-from-farming-not-just-power-plants/) -grist (Alex Hedge)- Opposite public opinion a leading cause of air pollution and the deaths associated with it is farming and the industry that surrounds it. IO found this article to be surprising not only because I wasn't aware of how much pollution farming produce but also the deaths that come along with air pollution in the US every year.
