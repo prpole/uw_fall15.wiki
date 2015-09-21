@@ -1,0 +1,2 @@
+# 9/21
+* [Design to fight poverty](http://www.nytimes.com/2007/05/29/science/29cheap.html?_r=0) - NY Times (Saiti) - New designs including pot-in-pot cooler, Lifestraw drinking filter etc. that would help the poor to improve their quality of life. 
