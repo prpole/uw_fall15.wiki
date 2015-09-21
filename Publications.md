@@ -7,6 +7,7 @@
 * [Environment Magazine](http://www.environmentmagazine.org) (Sammy)
 * [The Economist](http://www.economist.com/) (Sakila)
 * [Chicago Magazine](http://www.chicagomag.com) (Vasudha)
+* [Conservation Magazine](http://conservationmagazine.org/) (Sakila)
 
 # News and Opinion Sites
 * [Clean Technica](http://cleantechnica.com/) (Marco)
