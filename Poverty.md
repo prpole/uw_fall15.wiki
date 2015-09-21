@@ -1,2 +1,5 @@
 # 9/21
 * [Conservation and Poverty Reduction](http://conservationmagazine.org/2011/03/conservation-and-poverty/)-Conservation Magazine (Sakila) Although eliminating poverty seems to be part of the goal of creating a sustainable environment, there is correlation between extreme rural poverty and the richest spots of biodiversity. Pearce reconsiders the definition of poverty and our understanding of natural resources. He reviews the few studies done exploring the link between poverty and conservation. 
+
+# 9/21
+* [3 Ways Humans Create Poverty](http://therules.org/3-ways-humans-create-poverty/)- The Rules (Blake) People do not only create wealth, but also poverty. It is commonly assumed that wealth is the result of action and poverty is the result of no action, but such a theory ignores circumstance. People being forced off common land, colonialism funneling the world's wealth into a single place, and lopsided trade agreements have all created and sustained poverty. High rates of wealth concentrated in a small class inherently causes billions of others to be poor.
