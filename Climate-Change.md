@@ -1,6 +1,8 @@
 # 9/21
 * [Bangladeshi Prime Minister wins UN environment prize for leadership on climate change](http://www.un.org/apps/news/story.asp?NewsID=51865#.VfdEuekwjzI) - United Nations News Centre (Sammy) - Bangladeshi Prime Minister Sheikh Hasina is one of the winners of the United Nations Champion of the Earth award for her work in changing climate change policy in Bangladesh. Bangladesh is a country with a high population and is already facing the effects of climate change in increasingly damaging cyclones, floods, and draughts. Sheikh Hasina has implemented comprehensive legislation concerning climate change, including an amendment to the Bangladesh Constitution that protects the environment and natural resources.
 
+* [Pope gets push-back on environment](http://www.kansascity.com/living/religion/article35844462.html) - The Kansas City Star (Alex) - Pope Francis will urge Congress and UN delegates to take stronger action on climate change with regard to the world's poor. The difficulty in balancing environment and economy is apparent with the example of La Oroya, Peru, which cannot afford any more pollution from power plants, but also can't afford to keep them shut down because without jobs, the poverty is insupportable. 
+
 # 9/14
 * [Burning All Fossil Fuels Could Thaw Antarctica, Raise Seas: Study](http://www.nbcnews.com/science/environment/burning-all-fossil-fuels-could-thaw-antarctica-raise-seas-study-n425951) - NBC News (Hy) - Burning fossil fuels create carbon dioxide, which creates the greenhouse effect and traps more heat in Earth. This heat, as a study suggests, can melt a large portion of Antarctica as to rise the sea level 58 meters. As the article suggests, this change can cause huge global effects, for good or for worse.
 
