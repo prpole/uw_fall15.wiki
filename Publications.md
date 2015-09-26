@@ -15,6 +15,7 @@
 * [Green Biz](http://www.greenbiz.com/) (Paulina)
 * [The Conversation](https://theconversation.com/us) (Alex K.)
 * [Grist](http://grist.org) (Alex H.)
+* [Berkeley News](http://news.berkeley.edu/) (Sakila)
 * [The Rules](http://therules.org) (Blake)
 
 # Blogs
