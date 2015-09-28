@@ -1,7 +1,9 @@
-# 9/27
+# 9/28
+
 * [Online screening tool reveals racial disparities in environmental health hazards](http://news.berkeley.edu/2015/09/17/calenviroscreen-racial-disparity-environmental-hazards/) - Berkeley News (Sakila) A study conducted by UC Berkeley and California Environmental Protection Agency shows that communities with racial differences are most prone to environmental hazards. CalEnviroScreen, an online screening tool use 11 indicators of pollution burden and 6 indicators of population vulnerabilities. To get information regarding the makeup of the population of different communities, they used information collected by the Census. “The findings indicate that people of color — especially African American and Latino Californians — are much more likely than white Californians to be exposed to both environmental and social stressors that impact health”; there is more to environmental and health disparities than just differences in income.
 
 # 9/21
+
 * [Conservation and Poverty Reduction](http://conservationmagazine.org/2011/03/conservation-and-poverty/)-Conservation Magazine (Sakila) Although eliminating poverty seems to be part of the goal of creating a sustainable environment, there is correlation between extreme rural poverty and the richest spots of biodiversity. Pearce reconsiders the definition of poverty and our understanding of natural resources. He reviews the few studies done exploring the link between poverty and conservation. 
 
 * [3 Ways Humans Create Poverty](http://therules.org/3-ways-humans-create-poverty/) - The Rules (Blake) People do not only create wealth, but also poverty. It is commonly assumed that wealth is the result of action and poverty is the result of no action, but such a theory ignores circumstance. People being forced off common land, colonialism funneling the world's wealth into a single place, and lopsided trade agreements have all created and sustained poverty. High rates of wealth concentrated in a small class inherently causes billions of others to be poor.
