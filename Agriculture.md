@@ -6,3 +6,8 @@
 
 
 * [You Need Phosphorus to Live—and We're Running Out] (http://www.motherjones.com/environment/2013/05/fertilizer-peak-phosphorus-shortage) - motherjones.com (Hy) - Industrial sized farming is made possible by synthetic fertilizer and its advent accounts for a huge part of Earth's population. Phosphorus, however, is running out as the world's population demand grows exponentially. The problem is sustainability, because as the supply-demand rule dictates: when phosphorus runs low, its price will skyrocket. This spells trouble for farmers worldwide, and the situation is exacerbated by the political fact that Morocco holds 85% of the world's known phosphorus reserve.
+
+# 9/28
+
+* [How Grazing Cows Can Save the Planet, and Other Surprising Ways of Healing the Earth]
+(http://articles.mercola.com/sites/articles/archive/2014/01/12/grazing-cows-biological-farming.aspx) - mercola.com (Blake) - Conventional farming is very damaging to the earth. It removes CO2 from the soil and pumps it into the air. However, holistic herd management is able to reduce and even reverse this effect, increasing land productivity. Just allowing animals to graze on land does a variety of helpful things to the land that can restore it and reverse desertification.  
