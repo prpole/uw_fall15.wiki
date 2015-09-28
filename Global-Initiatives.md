@@ -1,3 +1,8 @@
+# 9/27
+[USA and China Climate Plan](http://grist.org/climate-energy/obama-and-xi-unveil-shiny-new-u-s-china-climate-deal/) -grist (Hedge)
+
+Somewhat overshadowed in the news by the pope and UN conference was the meeting between Obama and the president of China. In the Chinese president's first visit to the states the two nations came to an agreement on how to tackle few pressing environmental issues. At the forefront of the plan was the reduction of the emissions from US and top put a peak on the amount of emissions that China would be putting out by 2030. 
+
 # 9/14
 
 * [California passes historic clean energy bill, but not before fossil fuel lobby takes its cut] (http://inhabitat.com/california-passes-historic-clean-energy-bill-but-not-before-fossil-fuel-lobby-takes-its-cut/) - Inhabitat (Vasudha) - California legislation passed a new bill, The Clean Energy and Reduction Act, to target the year 2030 to source half of the state's energy in renewable resources. The bill, however, makes it more difficult for automobile companies to meet their fossil fuel goals to satisfy the fossil fuel lobby.
@@ -11,8 +16,5 @@
 
 The United Nations recently launched a 15-year plan to battle global poverty, improve education and health care, and curb climate change. The new plan calls for financial support from both the "developed North" and the "developing South" as opposed to the original top-down plan in which developed countries supported developing countries. While some critics say that the goals are too grand to be accomplished, others claim that the extent is necessary for human survival.
 
-#9/27
-[USA and China Climate Plan](http://grist.org/climate-energy/obama-and-xi-unveil-shiny-new-u-s-china-climate-deal/) -grist (Hedge)
 
-Somewhat overshadowed in the news by the pope and UN conference was the meeting between Obama and the president of China. In the Chinese president's first visit to the states the two nations came to an agreement on how to tackle few pressing environmental issues. At the forefront of the plan was the reduction of the emissions from US and top put a peak on the amount of emissions that China would be putting out by 2030. 
 
