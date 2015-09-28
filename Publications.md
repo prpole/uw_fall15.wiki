@@ -22,6 +22,10 @@
 * [State of the Planet - Earth Institute](http://blogs.ei.columbia.edu/) (Phil)
 * [The Sinosphere (NY Times Blog)](http://sinosphere.blogs.nytimes.com/) (Gary)
 
+# Academic Journals
+
+* [The Monthly Review](http://monthlyreview.org) (Phil)
+
 # Organizations
 * [Food Tank](http://foodtank.com/) (Chris)
 
