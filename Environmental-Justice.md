@@ -1,2 +1,6 @@
+# 9/28
+* [How climate change efforts by developed countries are hurting Africa’s rural poor]
+(https://theconversation.com/how-climate-change-efforts-by-developed-countries-are-hurting-africas-rural-poor-47428) - The Conversation (Tulsi) - Land grabbing is where typically western countries control land in developing nations to set up forestry plantations in order to make amends for the environmental damage their practices are inflicting. Polluters purchase carbon credits and pay local communities to set up plantations. But one of the consequences of this practice is that it displaces the poorest people in rural areas and cuts off their access to land that they used to grow food, graze animals, and partake in cultural rituals. As a result, violence has erupted.
+
 # 9/14
 * [Pope Francis warns of 'grave consequences' if climate change is ignored](http://www.catholicnewsagency.com/news/pope-francis-warns-of-grave-consequences-if-climate-change-is-ignored-94848/) - Catholic News Agency (Vasudha) - In a meeting hosted by the Foundation for Sustainable Development, Pope Francis reinforced some of Leopold's assertions from "The Land Ethic," namely the vicious cycle of poverty and unsustainable living and the collective ethical obligation communities have to the environment.
