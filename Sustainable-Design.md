@@ -5,3 +5,8 @@
 # 9/21
 
 * [Design to fight poverty](http://www.nytimes.com/2007/05/29/science/29cheap.html?_r=0) - NY Times (Saiti) - New designs including pot-in-pot cooler, Lifestraw drinking filter etc. that would help the poor to improve their quality of life. 
+
+# 9/29
+
+* [Green Energy for the Poor](http://www.nytimes.com/2015/09/10/opinion/green-energy-for-the-poor.html) -NY Times (Gary) Enterprises in Africa are getting creative in making green energy accessible for the poor. Solar power is used to replace the less eco-friendly kerosene as a source of electricity. Better land use also helps restore degraded lands, increase agricultural productivity, and counter climate change.
+
