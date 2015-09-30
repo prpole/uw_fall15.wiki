@@ -2,6 +2,10 @@
 
 * [Online screening tool reveals racial disparities in environmental health hazards](http://news.berkeley.edu/2015/09/17/calenviroscreen-racial-disparity-environmental-hazards/) - Berkeley News (Sakila) A study conducted by UC Berkeley and California Environmental Protection Agency shows that communities with racial differences are most prone to environmental hazards. CalEnviroScreen, an online screening tool use 11 indicators of pollution burden and 6 indicators of population vulnerabilities. To get information regarding the makeup of the population of different communities, they used information collected by the Census. “The findings indicate that people of color — especially African American and Latino Californians — are much more likely than white Californians to be exposed to both environmental and social stressors that impact health”; there is more to environmental and health disparities than just differences in income.
 
+* [Poverty inseparable from environmental sustainability, UN says]
+  (http://national.deseretnews.com/article/6233/poverty-inseparable-from-environmental-sustainability-un-says.html)-
+  (Mohamed) Last week, members of the UN decided to create a new 15-year agenda for fighting poverty since the last agenda expires this year. The last fifteen years policy was successful at cutting the extreme poverty rate in half. This new agenda is completely rewritten instead of merely revised. Much of the agenda is focused on eradication of poverty by dealing with environmental issues that could cause food shortage and more poverty.
+
 # 9/21
 
 * [Conservation and Poverty Reduction](http://conservationmagazine.org/2011/03/conservation-and-poverty/)-Conservation Magazine (Sakila) Although eliminating poverty seems to be part of the goal of creating a sustainable environment, there is correlation between extreme rural poverty and the richest spots of biodiversity. Pearce reconsiders the definition of poverty and our understanding of natural resources. He reviews the few studies done exploring the link between poverty and conservation. 
