@@ -1,3 +1,7 @@
+#10/05
+
+* [Artificial leaf: New efficiency record for solar hydrogen production is 14 percent](http://www.sciencedaily.com/releases/2015/09/150915090413.htm)- ScienceDaily (Saiti)- Artificial leaves have proven to be the most effective way to produce solar hydrogen in order to promote usage of renewable energy sources. 
+
 # 9/28
 
 * [This City Turns Brown Into Green, Just as the Pope Wishes](http://news.nationalgeographic.com/2015/09/15925-pope-francis-Philadelphia-environment-green-space-gardens-immigrants/) - National Geographic (Alex) - After the Pope's extensive discussion on the need for more green space in cities, he will visit a mostly immigrant neighborhood in Southern Philadelphia where they are working to preserve the natural greenery amidst the poverty.  
@@ -9,4 +13,3 @@
 # 9/28
 
 * [Green Energy for the Poor](http://www.nytimes.com/2015/09/10/opinion/green-energy-for-the-poor.html) -NY Times (Gary) Enterprises in Africa are getting creative in making green energy accessible for the poor. Solar power is used to replace the less eco-friendly kerosene as a source of electricity. Better land use also helps restore degraded lands, increase agricultural productivity, and counter climate change.
-
