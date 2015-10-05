@@ -1,3 +1,6 @@
+#10/5
+* [Forget 'Developing' Poor Countries, It's Time to 'De-develop' Rich Countries](http://therules.org/forget-developing-poor-countries-its-time-to-de-develop-rich-countries/) (Sakila) -This author suggests an alternative for the Sustainable Development Goals (SDGs); rather than "catching up" underdeveloped countries, perhaps we should 'de-develop' richer countries. Nations we name underdeveloped, such as Cuba, are actually using around 1.8 hectares of resources, an amount considered 'sustainable', while the US uses 8 hectares. Instead of trying to develop 'underdeveloped' countries, we should use them as examples of sustainable nations.  
+
 # 9/28
 
 * [USA and China Climate Plan](http://grist.org/climate-energy/obama-and-xi-unveil-shiny-new-u-s-china-climate-deal/) -grist (Hedge) - Somewhat overshadowed in the news by the pope and UN conference was the meeting between Obama and the president of China. In the Chinese president's first visit to the states the two nations came to an agreement on how to tackle few pressing environmental issues. At the forefront of the plan was the reduction of the emissions from US and top put a peak on the amount of emissions that China would be putting out by 2030. 
