@@ -1,6 +1,7 @@
 #10/05
 
 * [Artificial leaf: New efficiency record for solar hydrogen production is 14 percent](http://www.sciencedaily.com/releases/2015/09/150915090413.htm)- ScienceDaily (Saiti)- Artificial leaves have proven to be the most effective way to produce solar hydrogen in order to promote usage of renewable energy sources. 
+* [Biomimicry Contest](http://grist.org/food/check-out-the-finalists-of-this-biomimicry-invention-contest/) - Grist (Phil) - Biomimicry is the coolest thing I've ever seen. 
 
 # 9/28
 
