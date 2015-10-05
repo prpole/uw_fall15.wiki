@@ -1,3 +1,6 @@
+# 10/5
+* [Kansas beef industry seeks sustainability for environment, finances](http://cjonline.com/news/business/2015-10-03/kansas-beef-industry-seeks-sustainability-environment-finances) - The Topeka Capital Journal (Chris) - In Kansas, the beef industry is now looking into ways to both help the environment and earn more money. There are several implementations of new farm techniques which both help save the environment and allow for farmers to make more profits through mimicking what natural grazers used to do in the lands. Kansas State University and K.Coe Isom, an agricultural consulting business, are working together to educate farmers on ways to increase both productivity and sustainability. 
+
 # 9/28
 
 * [How Grazing Cows Can Save the Planet, and Other Surprising Ways of Healing the Earth]
@@ -11,4 +14,3 @@
 
 
 * [You Need Phosphorus to Live—and We're Running Out] (http://www.motherjones.com/environment/2013/05/fertilizer-peak-phosphorus-shortage) - motherjones.com (Hy) - Industrial sized farming is made possible by synthetic fertilizer and its advent accounts for a huge part of Earth's population. Phosphorus, however, is running out as the world's population demand grows exponentially. The problem is sustainability, because as the supply-demand rule dictates: when phosphorus runs low, its price will skyrocket. This spells trouble for farmers worldwide, and the situation is exacerbated by the political fact that Morocco holds 85% of the world's known phosphorus reserve.
-
