@@ -1,4 +1,11 @@
 #10/5
+[COP21, the litmus test for action on climate change: FM](http://www.kuenselonline.com/cop21-the-litmus-test-for-action-on-climate-change-fm/) -Kuensel (Bhutan's National English paper)(Gary) This article talks about Bhutan's reaction toward the new UN Millennium Development Goals, which is very much in line with Bhutan's philosophy for its development. Bhutan uses GNH (gross national happiness) to measure the level of its development. Rather than emulating the western path of industrial development, Bhutan's government focuses on improving its people's happiness by preserving its environment and culture while maintaining a sustainable economic growth.
+
+
+
+
+
+#10/5
 * [Forget 'Developing' Poor Countries, It's Time to 'De-develop' Rich Countries](http://therules.org/forget-developing-poor-countries-its-time-to-de-develop-rich-countries/) (Sakila) -This author suggests an alternative for the Sustainable Development Goals (SDGs); rather than "catching up" underdeveloped countries, perhaps we should 'de-develop' richer countries. Nations we name underdeveloped, such as Cuba, are actually using around 1.8 hectares of resources, an amount considered 'sustainable', while the US uses 8 hectares. Instead of trying to develop 'underdeveloped' countries, we should use them as examples of sustainable nations.  
 
 # 9/28
@@ -15,8 +22,6 @@
 
 * [ Our piece on the "Sustainable Development Goals" Worthy of support](http://www.economist.com/blogs/freeexchange/2015/04/our-piece-sustainable-development-goals) - The Economist (Sakila) - The United Nations General Assembly has agreed on creating on Sustainable Development Goals (SDGs), an updated version of the Millennium Development Goals (MDGs), which consists of seventeen goals targeting 169 countries. Like The Brundtland Report, the Assembly believes that poverty can be ended and aims to do so using the SDGs. Despite the post 2015-development agenda created during the Financing for Development conference, some of the goals proposed by the SDGs are unrealistic and unachievable (Bhattachary, “Worthy of Support”).
 * [Sustainable Development Goal 10: Reduce inequality among countries](http://www.greenbiz.com/article/sustainable-development-goal-10-reduce-inequality-among-countries) - Green Biz (Paulina) 
-
-
 
 
 
