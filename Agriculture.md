@@ -1,6 +1,9 @@
 # 10/5
 * [Kansas beef industry seeks sustainability for environment, finances](http://cjonline.com/news/business/2015-10-03/kansas-beef-industry-seeks-sustainability-environment-finances) - The Topeka Capital Journal (Chris) - In Kansas, the beef industry is now looking into ways to both help the environment and earn more money. There are several implementations of new farm techniques which both help save the environment and allow for farmers to make more profits through mimicking what natural grazers used to do in the lands. Kansas State University and K.Coe Isom, an agricultural consulting business, are working together to educate farmers on ways to increase both productivity and sustainability. 
 
+* [Agriculture in China: The industrial mirage]
+(https://www.devex.com/news/agriculture-in-china-the-industrial-mirage-87034) - Devex (Hedge) - As China has seen rapid growth over the past couple of decades the agricultural industry has struggles to keep up with the demand. Now as the country is being industrialized many rural farmers are moving into the the cities leaving a serious lack in the labor force. The remaining small holder farmers struggling to keep up with demand and are using outdated and unhealthy practices.
+
 # 9/28
 
 * [How Grazing Cows Can Save the Planet, and Other Surprising Ways of Healing the Earth]
