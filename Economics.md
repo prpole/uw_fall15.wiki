@@ -2,6 +2,8 @@
 * [3 Reasons Why Shell Halted Drilling in the Arctic]
 (http://news.nationalgeographic.com/energy/2015/09/150928-3-reasons-shell-halted-drilling-in-the-arctic/) - National Geographic (Alex) After lengthy protests from "kayactivists," Shell finally declared they would stop drilling in the Arctic, due to the following reasons: drilling didn’t deliver sufficient yield, it was expensive, and continuing would have further damaged the company's reputation through the fervent protests.
 
+* [You Pay or We Drill](http://conservationmagazine.org/2013/12/how-do-we-not-drill/) - Conservation (Sammy) President Rafael Correa asked the world for $3.6 billion in order for Ecuador to not drill for oil in its Yusaní National Park. While the world balked at this idea, it might be a promising economic approach to reigning in carbon emissions. 
+
 
 # 9/21
 * [Land degradation costs the world up to $10.6tn a year, report says]
