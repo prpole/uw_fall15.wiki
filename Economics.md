@@ -1,3 +1,6 @@
+# 10/11
+* [Reversing the Tide: Cities and Countries are Rebelling Against Water Privatization, and Winning](http://www.occupy.com/article/reversing-tide-cities-and-countries-are-rebelling-against-water-privatization-and-winning) - Occupy (Sakila) Water privatization is encouraged by International Monetary Fund, the World Bank and most national governments, however there seems to be no difference in state run water and the government owned water. In fact, the only difference is increased tarriffs for privately owned water, making clean water more inaccessible for people. Thus, there has been a movement across nations to pursue a publicly shared water supply. The article covers the struggle of nations to reverse the privatization of water. 
+
 # 10/4
 * [3 Reasons Why Shell Halted Drilling in the Arctic]
 (http://news.nationalgeographic.com/energy/2015/09/150928-3-reasons-shell-halted-drilling-in-the-arctic/) - National Geographic (Alex) After lengthy protests from "kayactivists," Shell finally declared they would stop drilling in the Arctic, due to the following reasons: drilling didn’t deliver sufficient yield, it was expensive, and continuing would have further damaged the company's reputation through the fervent protests.
