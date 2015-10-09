@@ -1,3 +1,6 @@
+# 10/12
+*[India to curb greenhouse gas emissions 35 percent by 2030: reactions] (http://blueandgreentomorrow.com/2015/10/02/india-to-curb-greenhouse-gas-emissions-35-percent-by-2030-reactions/) - Blue & Green Tomorrow (Marco) - Prime Minister Modi announced that India will decrease its use of fossil fuels. In specific, the country hopes to have 40% of its energy come from non-fossil fuel sources by the year 2030. This is a monumental step for India, which is the second most populated country in the world, and which has had a bad history with carbon emissions and pollution.
+
 # 10/5
 * [Woolly Workers: Sheep 'mow' grass at Lawrenceville School's solar field] (http://www.nj.com/mercer/index.ssf/2015/07/woolly_workers_are_watts_up_at_the_lawrenceville_s.html) - nj.com (Marco) - The Lawrenceville School has the largest solar farm of any school in the nation, satisfying nearly 100% of its energy needs. The patch of land the solar panels are placed on used to be mowed and trimmed at an expensive cost, but a newer and more sustainable solution has been found to control the weeds and grasses growing underneath the panels. Sheep have been released in the patch of land and they naturally graze it, which is a win win situation for the school and farmers. The grass gets grazed, the sheep get fed, and everybody pays less.
 
