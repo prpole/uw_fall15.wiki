@@ -1,4 +1,6 @@
 # 10/12
+* [In California, Electric Cars Outpace Plugs, and Sparks Fly] (http://www.nytimes.com/2015/10/11/science/in-california-electric-cars-outpace-plugs-and-sparks-fly.html?action=click&contentCollection=science&region=rank&module=package&version=highlights&contentPlacement=1&pgtype=sectionfront) - NY Times (Hy) - California has set ambitious goals to have more electric cars. But the push has a side effect: people are fighting over charging stations because there aren't enough of them. Because electricity is free/very cheap, it is coveted by many people. To exacerbate the situation, charging stations are expensive to implement and so it is likely in the future there will be an even worse car to charge station ratio. So much for sustainability.
+
 * [India to curb greenhouse gas emissions 35 percent by 2030: reactions] (http://blueandgreentomorrow.com/2015/10/02/india-to-curb-greenhouse-gas-emissions-35-percent-by-2030-reactions/) - Blue & Green Tomorrow (Marco) - Prime Minister Modi announced that India will decrease its use of fossil fuels. In specific, the country hopes to have 40% of its energy come from non-fossil fuel sources by the year 2030. This is a monumental step for India, which is the second most populated country in the world, and which has had a bad history with carbon emissions and pollution.
 
 # 10/5
