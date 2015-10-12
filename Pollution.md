@@ -1,3 +1,9 @@
+#10/11
+*[Cities could be big players when it comes to cutting emissions](http://grist.org/cities/cities-could-be-big-players-when-it-comes-to-cutting-carbon-emissions/)- As nations are failing to make initiatives for emissions of pollution cities can start to take it upon themselves to solve the issue. Even though they cannot control the type of fuel they usually receive they could reward things like proper building techniques and materials to help reduce the amount of emissions that they cause. (Hedge)
+
+
+
+
 #9/28
 * [Making Money from CO2](http://www.theguardian.com/environment/2015/sep/27/making-money-co2)- "Imagine if waste carbon dioxide in the air could be turned into useful products such as fuels, building materials, or even baking powder. Various companies are already using this technology. Novomer, a company in Massachusetts, has developed catalysts that convert CO2 into plastics, for example. Much of the gas used by these companies is waste CO2 from polluting industries. If the technology is further developed so it can create nano fibers cheaply, it could become a revolutionary way to address climate change. (Paulina)
 
