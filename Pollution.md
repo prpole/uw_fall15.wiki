@@ -1,4 +1,6 @@
 #10/11
+* [With Dow, Coca-Cola, Ocean Conservancy seeks to cap plastic pollution](http://www.greenbiz.com/article/dow-coca-cola-ocean-conservancy-seeks-cap-plastic-pollution) - GreenBiz (Sammy) - The Ocean Conservancy is making an attempt at a long-term, large-scale solution to plastic pollution. It wants to reduce pollution from the five major plastic pollution-producing countries by stopping the waste from reaching the ocean in the first place.
+
 *[Cities could be big players when it comes to cutting emissions](http://grist.org/cities/cities-could-be-big-players-when-it-comes-to-cutting-carbon-emissions/)- As nations are failing to make initiatives for emissions of pollution cities can start to take it upon themselves to solve the issue. Even though they cannot control the type of fuel they usually receive they could reward things like proper building techniques and materials to help reduce the amount of emissions that they cause. (Hedge)
 
 
