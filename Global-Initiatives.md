@@ -1,3 +1,6 @@
+#10/11
+[Women and Girls Lead Sustainable Development for All](http://www.huffingtonpost.com/anna-shen/women-sustainable-development_b_8260628.html) -(Mohamed) A remarkable consensus has emerged: Women's leadership and inclusion is essential for meeting not only UN Sustainable Development Goal No. 5 -- gender equality -- but the 16 other global goals as well. The women's agenda is becoming the global agenda.
+
 #10/5
 [COP21, the litmus test for action on climate change: FM](http://www.kuenselonline.com/cop21-the-litmus-test-for-action-on-climate-change-fm/) -Kuensel (Bhutan's National English paper)(Gary) This article talks about Bhutan's reaction toward the new UN Millennium Development Goals, which is very much in line with Bhutan's philosophy for its development. Bhutan uses GNH (gross national happiness) to measure the level of its development. Rather than emulating the western path of industrial development, Bhutan's government focuses on improving its people's happiness by preserving its environment and culture while maintaining a sustainable economic growth.
 
@@ -22,6 +25,5 @@
 
 * [ Our piece on the "Sustainable Development Goals" Worthy of support](http://www.economist.com/blogs/freeexchange/2015/04/our-piece-sustainable-development-goals) - The Economist (Sakila) - The United Nations General Assembly has agreed on creating on Sustainable Development Goals (SDGs), an updated version of the Millennium Development Goals (MDGs), which consists of seventeen goals targeting 169 countries. Like The Brundtland Report, the Assembly believes that poverty can be ended and aims to do so using the SDGs. Despite the post 2015-development agenda created during the Financing for Development conference, some of the goals proposed by the SDGs are unrealistic and unachievable (Bhattachary, “Worthy of Support”).
 * [Sustainable Development Goal 10: Reduce inequality among countries](http://www.greenbiz.com/article/sustainable-development-goal-10-reduce-inequality-among-countries) - Green Biz (Paulina) 
-
 
 
