@@ -1,6 +1,8 @@
 #10/11
 [Women and Girls Lead Sustainable Development for All](http://www.huffingtonpost.com/anna-shen/women-sustainable-development_b_8260628.html) -(Mohamed) A remarkable consensus has emerged: Women's leadership and inclusion is essential for meeting not only UN Sustainable Development Goal No. 5 -- gender equality -- but the 16 other global goals as well. The women's agenda is becoming the global agenda.
 
+[Keeping the sustainable development flame alive](http://thebrokeronline.eu/Articles/Keeping-the-sustainable-development-flame-alive) - (Blake) The history of sustainable development regarding the UN and its members since the Rio summit in 1987. For the most part, policy makers have done very little since then. However, initiatives have recently been set in various countries and sustainable development may get a second wind.
+
 #10/5
 [COP21, the litmus test for action on climate change: FM](http://www.kuenselonline.com/cop21-the-litmus-test-for-action-on-climate-change-fm/) -Kuensel (Bhutan's National English paper)(Gary) This article talks about Bhutan's reaction toward the new UN Millennium Development Goals, which is very much in line with Bhutan's philosophy for its development. Bhutan uses GNH (gross national happiness) to measure the level of its development. Rather than emulating the western path of industrial development, Bhutan's government focuses on improving its people's happiness by preserving its environment and culture while maintaining a sustainable economic growth.
 
