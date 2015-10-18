@@ -1,3 +1,6 @@
+#10/18
+* [The Future Will Not be Dry] (http://conservationmagazine.org/2014/10/the-future-will-not-be-dry/) - Conservation Magazine (Sakila) - Sea levels have been rising gradually, 3 mm a year, but in certain countries like Bangladesh, the sea level is rising at 6 times that rate. The article proposes approaches to lessen the impact by creating _"soft"_ barriers rather than hard sturdy seawalls. This type of infrastructure will allow the water to be absorbed rather than pushed with more ferocity in another direction.
+ 
 #9/21
 *[A Scientific Look at the Damage California's Drought is Causing](http://america.aljazeera.com/watch/shows/techknow/2015/9/the-scientific-damage-of-californias-drought.html) - Al-Jazeera America (Mohamed) - The Department of Global Ecology is using new aerial technology to track the devastation of the four-year epic drought occurring in California. Their finds are more worrying than what they originally expected. The next step is to figure out how much of the world's forests are at risk.
 
