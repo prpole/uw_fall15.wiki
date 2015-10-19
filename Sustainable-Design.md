@@ -1,3 +1,7 @@
+#10/19
+
+* [3D-Printed Eco-Friendly Bikinis Help Clean The Ocean By Absorbing Pollution] (http://www.ibtimes.com/3d-printed-eco-friendly-bikinis-help-clean-ocean-absorbing-pollution-2146032) - UC Riverside researchers designed a 3D swimsuit that absorbs pollutants from the ocean with a cost-effective sponge. The technology can be extended to other clothing and non-clothing items.
+
 #10/05
 
 * [Artificial leaf: New efficiency record for solar hydrogen production is 14 percent](http://www.sciencedaily.com/releases/2015/09/150915090413.htm)- ScienceDaily (Saiti)- Artificial leaves have proven to be the most effective way to produce solar hydrogen in order to promote usage of renewable energy sources. 
