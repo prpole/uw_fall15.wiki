@@ -1,3 +1,6 @@
+#10/19
+* [Nicaragua canal raises questions that remain unanswered, says study](http://www.latimes.com/world/mexico-americas/la-fg-nicaragua-canal-environment-20151001-story.html)-(LA Times) A recent study done by the Britain-based ERM consulting firm that was hired to perform the project’s environmental impact assessment surveyed the possibility that there might not be enough water to fill the 175-mile canal and the risks of seismic activity to the locks and "also urges its client to hold further consultations with indigenous communities along the canal's pathway that will be displaced and relocated." However neither the company building the canal, nor the Nicaraguan government have made the report public; only a short summary was released that leaves many other important questions unanswered. (Paulina)
+
 #10/18
 *[Plastic water bottle ban leads to unexpected results](http://grist.org/article/plastic-water-bottle-ban-leads-to-unexpected-results/)-(Hedge) In order to cut back on pollution UVM reduced access to water bottles on campus but this has been connected to college students make unhealthy drink choices. 
 
