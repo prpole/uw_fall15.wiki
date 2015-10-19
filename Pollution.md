@@ -1,3 +1,9 @@
+#10/18
+*[Plastic water bottle ban leads to unexpected results](http://grist.org/article/plastic-water-bottle-ban-leads-to-unexpected-results/)-(Hedge) In order to cut back on pollution UVM reduced access to water bottles on campus but this has been connected to college students make unhealthy drink choices. 
+
+
+
+
 #10/11
 * [With Dow, Coca-Cola, Ocean Conservancy seeks to cap plastic pollution](http://www.greenbiz.com/article/dow-coca-cola-ocean-conservancy-seeks-cap-plastic-pollution) - GreenBiz (Sammy) - The Ocean Conservancy is making an attempt at a long-term, large-scale solution to plastic pollution. It wants to reduce pollution from the five major plastic pollution-producing countries by stopping the waste from reaching the ocean in the first place.
 
