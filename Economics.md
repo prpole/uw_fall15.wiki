@@ -1,4 +1,8 @@
 #10/19
+* 
+[A new green wave](http://www.economist.com/news/business/21614152-few-pioneering-businesses-are-developing-sustainability-policies-worthy-name-new)-(Saiti)When firms practice sustainablity, it is to improve their own efficiency rather than for benefitting the community. 
+
+#10/19
 * [Mobilizing Greater Private Sector Engagement Critical to Solving the Climate Puzzle](http://www.worldbank.org/en/news/feature/2015/10/10/mobilizing-greater-private-sector-engagement-critical-to-solving-the-climate-puzzle) - The World Bank (Sammy) In order for the world to head down a low-carbon path, the private sector will have to have more innovation and ingenuity, as governments will not be able to handle the task alone. The World Bank is attempting to invest more in renewable energy and sustainable housing in an attempt to catalyze more movement in the private sector toward support for sustainable development.
 
 # 10/11
