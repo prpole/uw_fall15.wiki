@@ -1,6 +1,6 @@
 #10/19
 
-* [3D-Printed Eco-Friendly Bikinis Help Clean The Ocean By Absorbing Pollution] (http://www.ibtimes.com/3d-printed-eco-friendly-bikinis-help-clean-ocean-absorbing-pollution-2146032) - UC Riverside researchers designed a 3D swimsuit that absorbs pollutants from the ocean with a cost-effective sponge. The technology can be extended to other clothing and non-clothing items.
+* [3D-Printed Eco-Friendly Bikinis Help Clean The Ocean By Absorbing Pollution] (http://www.ibtimes.com/3d-printed-eco-friendly-bikinis-help-clean-ocean-absorbing-pollution-2146032) - International Business Times (Vasudha) - UC Riverside researchers designed a 3D swimsuit that absorbs pollutants from the ocean with a cost-effective sponge. The technology can be extended to other clothing and non-clothing items.
 
 #10/05
 
