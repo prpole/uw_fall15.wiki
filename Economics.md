@@ -1,6 +1,5 @@
 #10/19
-*
-[Africapitalism and the Private Sector's Role in Sustainable Development](http://www.vanguardngr.com/2015/10/africapitalism-a-philosophy-for-the-era-of-sustainable-development/)-(Mohamed)
+*[Africapitalism and the Private Sector's Role in Sustainable Development](http://www.vanguardngr.com/2015/10/africapitalism-a-philosophy-for-the-era-of-sustainable-development/)-(Mohamed)
 In order for African nations to continue developing, the private sector must wake up and take command of the situation.
 
 * 
