@@ -1,5 +1,5 @@
 # 10/26
-[154 Religious & Faith Leaders Call for Global Climate Deal](http://cleantechnica.com/2015/10/21/154-religious-faith-leaders-call-global-climate-deal/) - Clean Technica (Sammy) - 154 religious leaders from over 50 countries have united to call for a "fair, ambitious, and binding global deal" at the UN climate summit in Paris. These leaders feel that their religions support the view of Earth as a gift, and they want to contribute to the movement to form a more positive and all-encompassing climate deal.
+* [154 Religious & Faith Leaders Call for Global Climate Deal](http://cleantechnica.com/2015/10/21/154-religious-faith-leaders-call-global-climate-deal/) - Clean Technica (Sammy) - 154 religious leaders from over 50 countries have united to call for a "fair, ambitious, and binding global deal" at the UN climate summit in Paris. These leaders feel that their religions support the view of Earth as a gift, and they want to contribute to the movement to form a more positive and all-encompassing climate deal.
 
 # 9/28
 * [How climate change efforts by developed countries are hurting Africa’s rural poor]
