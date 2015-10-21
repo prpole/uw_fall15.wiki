@@ -1,3 +1,6 @@
+# 10/26
+[154 Religious & Faith Leaders Call for Global Climate Deal](http://cleantechnica.com/2015/10/21/154-religious-faith-leaders-call-global-climate-deal/) - Clean Technica (Sammy) - 154 religious leaders from over 50 countries have united to call for a "fair, ambitious, and binding global deal" at the UN climate summit in Paris. These leaders feel that their religions support the view of Earth as a gift, and they want to contribute to the movement to form a more positive and all-encompassing climate deal.
+
 # 9/28
 * [How climate change efforts by developed countries are hurting Africa’s rural poor]
 (https://theconversation.com/how-climate-change-efforts-by-developed-countries-are-hurting-africas-rural-poor-47428) - The Conversation (Tulsi) - Land grabbing is where typically western countries control land in developing nations to set up forestry plantations in order to make amends for the environmental damage their practices are inflicting. Polluters purchase carbon credits and pay local communities to set up plantations. But one of the consequences of this practice is that it displaces the poorest people in rural areas and cuts off their access to land that they used to grow food, graze animals, and partake in cultural rituals. As a result, violence has erupted.
