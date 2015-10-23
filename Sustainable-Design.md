@@ -1,3 +1,6 @@
+#10/26
+* [China visit seals deal on 'China Eden' project] (http://www.bbc.com/news/science-environment-34606824) - BBC (Marco) - Qingdao plans to build an iconic ‘Eden’ project in order to display Qingdao’s and China’s commitment to sustainability. The project, which has the potential to “instantly recognizable,” will cost Qingdao an estimated 100 million British Pounds. The project should easily make that money back in tourism revenue, just as a similar eden project in Cornwall did.
+
 #10/19
 
 * [3D-Printed Eco-Friendly Bikinis Help Clean The Ocean By Absorbing Pollution] (http://www.ibtimes.com/3d-printed-eco-friendly-bikinis-help-clean-ocean-absorbing-pollution-2146032) - International Business Times (Vasudha) - UC Riverside researchers designed a 3D swimsuit that absorbs pollutants from the ocean with a cost-effective sponge. The technology can be extended to other clothing and non-clothing items.
