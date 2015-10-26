@@ -1,3 +1,7 @@
+# 10/26
+* [Nearly 30 Years After Chernobyl Disaster, Wildlife Returns to the Area](http://www.livescience.com/52458-wildlife-populations-chernobyl-disaster.html?li_source=LI&li_medium=more-from-livescience) - livescience (Saiti) Recently the long uninhabited areas contaminated by nuclear radiation after the explosion is being resided by certain animals. It is not that, radiation hazard has decreased or that it is good for the animals. The animals move in because the place is free from human activities such as hunting and poaching and ensures better chances of their survival. 
+
+
 # 10/25
 * [Beavers Are Good For Streams]
 (http://grist.org/living/beavers-are-good-for-streams-now-watch-found-footage-of-beavers-parachuting/) -Grist(Hedge) Recently a University of Rhode Island did a study into the effect of beavers on rivers and it turns out that they decrease the amount of nitrogen in waters. This is important of possibly useful in the future in terms of naturally cleaning up water ways that are effect by nitrogen rich fertilizers that end up in water ways. Plus there is a video of a beaver parachuting!
