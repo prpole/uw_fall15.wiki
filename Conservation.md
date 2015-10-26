@@ -1,5 +1,5 @@
 # 10/26
-* [Nearly 30 Years After Chernobyl Disaster, Wildlife Returns to the Area](http://www.livescience.com/52458-wildlife-populations-chernobyl-disaster.html?li_source=LI&li_medium=more-from-livescience) - livescience (Saiti) Recently the long uninhabited areas contaminated by nuclear radiation after the explosion is being resided by certain animals. It is not that, radiation hazard has decreased or that it is good for the animals. The animals move in because the place is free from human activities such as hunting and poaching and ensures better chances of their survival. 
+* [Nearly 30 Years After Chernobyl Disaster, Wildlife Returns to the Area](http://www.livescience.com/52458-wildlife-populations-chernobyl-disaster.html?li_source=LI&li_medium=more-from-livescience) - livescience (Saiti) Recently the long uninhabited areas contaminated by nuclear radiation after the explosion is being resided by certain animals. It is not that radiation hazard has decreased or that it is good for the animals. The animals move in because the place is free from human activities such as hunting and poaching and ensures better chances of their survival. 
 
 
 # 10/25
