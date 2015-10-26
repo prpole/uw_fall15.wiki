@@ -1,6 +1,7 @@
 # 10/26
 * [154 Religious & Faith Leaders Call for Global Climate Deal](http://cleantechnica.com/2015/10/21/154-religious-faith-leaders-call-global-climate-deal/) - Clean Technica (Sammy) - 154 religious leaders from over 50 countries have united to call for a "fair, ambitious, and binding global deal" at the UN climate summit in Paris. These leaders feel that their religions support the view of Earth as a gift, and they want to contribute to the movement to form a more positive and all-encompassing climate deal.
-* [The Bronx is Breathing](http://www.nyenvironmentreport.com/the-bronx-is-breathing/) - New York Environment Report - South Bronx has leading rates of asthma diagnoses among children in New York and United States. Many environmental factors contribute to this, including atmospheric pollution from local factories. Because there are no expressways and highways withing Bronx, many industrial trucks must drive through civilian roads. Nine waste transfer sites are in this area carrying residental, but mostly commerical trash. 
+
+* [The Bronx is Breathing](http://www.nyenvironmentreport.com/the-bronx-is-breathing/) - New York Environment Report - South Bronx has leading rates of asthma diagnoses among children in New York and United States. Many environmental factors contribute to this, including atmospheric pollution from local factories. Because there are no expressways and highways withing Bronx, many industrial trucks must drive through civilian roads. Nine waste transfer sites are in this area carrying residential, but mostly commercial trash. Environmental activist groups work together to solve these problems.
 
 # 9/28
 * [How climate change efforts by developed countries are hurting Africa’s rural poor]
