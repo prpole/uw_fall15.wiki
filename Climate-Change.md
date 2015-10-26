@@ -1,3 +1,6 @@
+#10/26
+[Things are complicated between Arctic sea ice and air pollution] (http://grist.org/science/things-are-complicated-between-arctic-sea-ice-and-air-pollution/) - Grist (Tulsi) - The pollution from burning fossil fuels is causing global warming to melt the sea ice in the Arctic, but simultaneously aerosol pollution helps reflect sunlight from Earth and has offset 60% of Arctic warming in the last century. Fighting global warming with more pollution (aerosols) can actually buy Earth a decade more of ice in the Arctic!
+
 #10/18
 * [The Future Will Not be Dry] (http://conservationmagazine.org/2014/10/the-future-will-not-be-dry/) - Conservation Magazine (Sakila) - Sea levels have been rising gradually, 3 mm a year, but in certain countries like Bangladesh, the sea level is rising at 6 times that rate. The article proposes approaches to lessen the impact by creating _"soft"_ barriers rather than hard sturdy seawalls. This type of infrastructure will allow the water to be absorbed rather than pushed with more ferocity in another direction.
  
