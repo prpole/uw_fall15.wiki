@@ -1,3 +1,8 @@
+# 10/25
+* [Beavers Are Good For Streams]
+(http://grist.org/living/beavers-are-good-for-streams-now-watch-found-footage-of-beavers-parachuting/) -Grist(Hedge) Recently a University of Rhode Island did a study into the effect of beavers on rivers and it turns out that they decrease the amount of nitrogen in waters. This is important of possibly useful in the future in terms of naturally cleaning up water ways that are effect by nitrogen rich fertilizers that end up in water ways. Plus there is a video of a beaver parachuting!
+
+
 # 10/19
 * [Environmental Groups Sue Forest Service For Letting Nestlé Bottle Water Under 27-Years Expired License](http://thinkprogress.org/climate/2015/10/15/3712336/nestle-california-bottled-water-lawsuit/) - Climate Progress (Chris) - The Center for Biological Diversity and two other organizations are suing Nestlé for continuing to bottle water despite California's drought. Using a permit which expired 27 years ago, Nestlé has drawn over 28 million gallons of water from Strawberry Creek in the San Bernardino National Forest in 2014 alone. The lawsuit is to move the U.S. Forest Service to reevaluate the expired permits. Without Nestlé's operation, Ileene Anderson, from the Center of Biological Diversity, predicts that the habitats and wildlife would improve especially during California's drought.
 
