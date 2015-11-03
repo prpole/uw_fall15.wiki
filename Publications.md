@@ -8,6 +8,7 @@
 * [The Economist](http://www.economist.com/) (Sakila)
 * [Chicago Magazine](http://www.chicagomag.com) (Vasudha)
 * [Conservation Magazine](http://conservationmagazine.org/) (Sakila)
+* [Tikkun](http://www.tikkun.org/nextgen/)
 
 # News and Opinion Sites
 * [Clean Technica](http://cleantechnica.com/) (Marco)
