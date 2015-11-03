@@ -1,3 +1,6 @@
+# 11/2
+* [Diversity is the Lifeline for the Future of the Climate Movement](http://www.tikkun.org/nextgen/diversity-is-the-lifeline-for-the-future-of-the-climate-movement) - Tikkun (Sakila) - Although race (not socioeconomic status as often thought) is leading factor in siting polluting industries, people of color are minimally represented in leadership positions of the general environmental movement. The problem stems with internal racism within the movement. Environmental organizations must re prioritize to be more inclusive of other demographic groups.
+
 # 10/26
 * [154 Religious & Faith Leaders Call for Global Climate Deal](http://cleantechnica.com/2015/10/21/154-religious-faith-leaders-call-global-climate-deal/) - Clean Technica (Sammy) - 154 religious leaders from over 50 countries have united to call for a "fair, ambitious, and binding global deal" at the UN climate summit in Paris. These leaders feel that their religions support the view of Earth as a gift, and they want to contribute to the movement to form a more positive and all-encompassing climate deal.
 
