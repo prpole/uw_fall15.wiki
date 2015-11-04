@@ -1,6 +1,7 @@
 #11/02
 [Bernie Sanders: Climate Change Is The Biggest National Security Threat] (http://www.huffingtonpost.com/entry/bernie-sanders-climate-change_561db3bbe4b0c5a1ce610f4c) - Huffington Post (Marco) - Most democrats in the debate chose foreign countries as the biggest threats to national security, but Bernie Sanders chose climate change. The Middle East and China were the expected answers, but Bernie Sanders surprised the audience by bringing attention to climate change. The controversial answer helped Sanders stand out from the rest of the candidates.
 
+* [Greenland Is Melting Away](http://www.nytimes.com/interactive/2015/10/27/world/greenland-is-melting-away.html?ref=earth&_r=0) - The New York Times (Sammy) A group of scientists has begun to research rivers and ice sheets in Greenland to determine the rate at which the ice is melting away. The work is dangerous and precarious, but it could be invaluable in determining just how rapidly climate change is affecting our environment. 
 
 #10/26
 [Things are complicated between Arctic sea ice and air pollution] (http://grist.org/science/things-are-complicated-between-arctic-sea-ice-and-air-pollution/) - Grist (Tulsi) - The pollution from burning fossil fuels is causing global warming to melt the sea ice in the Arctic, but simultaneously aerosol pollution helps reflect sunlight from Earth and has offset 60% of Arctic warming in the last century. Fighting global warming with more pollution (aerosols) can actually buy Earth a decade more of ice in the Arctic!
