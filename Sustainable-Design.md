@@ -1,3 +1,6 @@
+#11/9
+* [Yes, that 3D-printed mansion is safe to live in] (https://www.washingtonpost.com/news/innovations/wp/2015/02/05/yes-that-3d-printed-mansion-is-safe-to-live-in/) - Washington Post (Marco) - 3d printing has been taken to a new level, as a company in China recently 3d printed a mansion that met China’s safety standards. This technology greatly reduces the cost and waste involved in construction, and therefore has the potential to create affordable housing for low income families. Eventually, the technology may be able to create fully functioning homes in under a day.
+
 #10/26
 * [China visit seals deal on 'China Eden' project] (http://www.bbc.com/news/science-environment-34606824) - BBC (Marco) - Qingdao plans to build an iconic ‘Eden’ project in order to display Qingdao’s and China’s commitment to sustainability. The project, which has the potential to “instantly recognizable,” will cost Qingdao an estimated 100 million British Pounds. The project should easily make that money back in tourism revenue, just as a similar eden project in Cornwall did.
 
