@@ -1,3 +1,8 @@
+# 11/8
+
+*[A Texas Utility Offers a Nighttime Special: Free Electricity] 
+(http://www.nytimes.com/2015/11/09/business/energy-environment/a-texas-utility-offers-a-nighttime-special-free-electricity.html?_r=0)- NY Times (Hedge)- In Texas the alternative energy source that is produce from wind power is standing out. Despite some critics of alternative energy inTexas the power generated from wind is so abundant that they are giving it away for free to customers.
+
 # 10/19
 
 * [The Airbnb of Solar? Israeli Transplant Launches Solar-Sharing Network] (http://www.triplepundit.com/2015/05/airbnb-solar-israeli-transplant-launches-solar-sharing-network/) - Triple Pundit (Marco) - Solar-sharing, the newest social trend in renewable energy, allows users to either install solar panels on their roof and share it with others living nearby, or purchase solar energy from neighbors who have solar panels. Thus, roof space is used efficiently and the solar energy that gets produced can be shared. Yeloha helps users install solar panels for free, and guarantees that clients’ electricity bills will be reduced, not to mention that the energy they use will be cleaner than energy produced from fossil fuels.
