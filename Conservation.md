@@ -1,3 +1,6 @@
+# 11/10
+* [Creation of National Park protects over 3.3 million acres of Amazon rainforest in Peru](https://www.rainforesttrust.org/news/sierra-del-divisor-created/) - Rainforest Trust (Chris) - On November 8th, Peruvian President Ollanta Humala approved the creation of a 3.3 million acre national park to protect the Amazon Rainforest. This park not only protects biodiversity but also 1 billion tons of carbon it stores. This park was founded through the efforts of the Rainforest Trust and CEDIA, who have collectively protected over 30 million acres of rainforests since their beginnings.
+
 # 10/26
 * [Nearly 30 Years After Chernobyl Disaster, Wildlife Returns to the Area](http://www.livescience.com/52458-wildlife-populations-chernobyl-disaster.html?li_source=LI&li_medium=more-from-livescience) - livescience (Saiti) Recently the long uninhabited areas contaminated by nuclear radiation after the explosion is being resided by certain animals. It is not that radiation hazard has decreased or that it is good for the animals. The animals move in because the place is free from human activities such as hunting and poaching and ensures better chances of their survival. 
 
